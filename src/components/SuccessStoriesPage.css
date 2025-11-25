@@ -1,0 +1,15 @@
+.success-stories-page {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.success-stories-page h2 {
+  font-size: 2.5em;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.success-stories-page p {
+  font-size: 1.1em;
+  color: #34495e;
+}

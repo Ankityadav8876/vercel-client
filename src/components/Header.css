@@ -1,0 +1,218 @@
+/* Header.css */
+.header {
+  background: linear-gradient(to right, #2196f3, #4caf50); /* Mix of vibrant blue and fresh green */
+  padding: 10px 20px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative; /* Needed for absolute positioning of mobile menu */
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.header .logo-icon {
+  height: 30px;
+  margin-right: 10px;
+}
+
+.header .logo a {
+  color: white; /* Ensure logo text is white */
+  text-decoration: none;
+}
+
+.header .navigation ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.header .navigation li {
+  margin-right: 25px;
+}
+
+.header .btn.primary-btn {
+  margin-left: 15px; /* Add margin to separate from navigation */
+  background-color: #f39c12; /* Orange color from the image */
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.header .btn.primary-btn:hover {
+  background-color: #e08e0b;
+}
+
+.header .navigation a {
+  color: white !important;
+  text-decoration: none;
+  font-size: 1em;
+  display: flex;
+  align-items: center;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+.header .navigation a i,
+.header .navigation .nav-logout-btn i {
+  margin-right: 8px;
+  font-size: 1.1em;
+}
+
+.header .navigation a:hover,
+.header .navigation .nav-logout-btn:hover {
+  color: #f39c12 !important; /* A warm gold/orange for emphasis */
+  text-decoration: none;
+}
+
+.header .navigation .nav-logout-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.header .btn.primary-btn {
+  margin-left: 15px;
+  background-color: #f39c12;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.header .btn.primary-btn:hover {
+  background-color: #e08e0b;
+}
+
+.hamburger-menu {
+  display: none; /* Hidden by default on desktop */
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5em;
+  cursor: pointer;
+  z-index: 1000; /* Ensure it's above other content */
+}
+
+/* Responsive adjustments for Header */
+@media (max-width: 768px) {
+  .header {
+    flex-wrap: wrap; /* Allow items to wrap */
+    justify-content: space-between; /* Space out logo and hamburger */
+  }
+
+  .header .logo {
+    flex-grow: 1; /* Allow logo to take available space */
+  }
+
+  .hamburger-menu {
+    display: block; /* Show hamburger menu on mobile */
+  }
+
+  .header .navigation {
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #282c34; /* Dark background for mobile menu */
+    position: absolute;
+    top: 60px; /* Position below the header */
+    left: 0;
+    right: 0;
+    z-index: 999; /* Ensure it's above other content but below hamburger */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .header .navigation.open {
+    max-height: 500px; /* Adjust as needed for content */
+    transition: max-height 0.5s ease-in;
+  }
+
+  .header .navigation ul {
+    flex-direction: column;
+    padding: 10px 20px;
+  }
+
+  .header .navigation li {
+    margin-right: 0;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .header .navigation a,
+  .header .navigation .nav-logout-btn {
+    padding: 12px 0;
+    width: 100%;
+    justify-content: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Separator for menu items */
+  }
+
+  .header .navigation li:last-child a,
+  .header .navigation li:last-child .nav-logout-btn {
+    border-bottom: none;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: center;
+    padding: 10px 20px;
+    box-sizing: border-box; /* Include padding in width */
+  }
+
+  .header .btn.primary-btn {
+    margin-left: 0;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Further adjustments for smaller mobile screens if necessary */
+@media (max-width: 480px) {
+  .header {
+    padding: 10px 15px;
+  }
+
+  .header .logo {
+    font-size: 1.1em;
+  }
+
+  .header .logo-icon {
+    height: 25px;
+  }
+
+  .hamburger-menu {
+    font-size: 1.3em;
+  }
+
+  .header .navigation {
+    top: 55px; /* Adjust top position for smaller header */
+  }
+
+  .header .navigation a,
+  .header .navigation .nav-logout-btn {
+    font-size: 0.95em;
+  }
+
+  .header .btn.primary-btn {
+    padding: 8px 15px;
+    font-size: 0.95em;
+  }
+}

@@ -1,0 +1,23 @@
+.footer {
+  background: linear-gradient(to right, #2196f3, #4caf50); /* Mix of vibrant blue and fresh green, consistent with header */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Responsive adjustments for Footer */
+@media (max-width: 768px) {
+  .footer {
+    padding: 15px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 10px 5px;
+    font-size: 0.8em;
+  }
+}

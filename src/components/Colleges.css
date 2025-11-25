@@ -1,0 +1,93 @@
+.colleges-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.colleges-container h1 {
+  text-align: center;
+  color: #2c3e50; /* Darker blue for heading */
+  margin-bottom: 30px;
+}
+
+.search-bar {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.search-bar input {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.search-bar input:focus {
+  border-color: #3498db; /* Brighter blue for focus */
+}
+
+.college-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.college-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid #e0e0e0; /* Light border for definition */
+}
+
+.college-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.college-card h2 {
+  color: #2980b9; /* Medium blue for college names */
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.college-card p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.college-card p strong {
+  color: #333;
+}
+
+.college-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #27ae60; /* Green for links, symbolizing growth/success */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.college-card a:hover {
+  color: #2196f3; /* Lighter blue on hover */
+  text-decoration: underline;
+}
+
+.no-colleges-message {
+  text-align: center;
+  font-size: 18px;
+  color: #7f8c8d; /* Muted grey for informational text */
+  grid-column: 1 / -1; /* Span across all columns */
+  padding: 50px 0;
+}
